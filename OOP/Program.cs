@@ -11,5 +11,5 @@ TenProgram tenProgram = new TenProgram();
 //tenProgram.PrimeNumber();
 
 //tenProgram.reverseString();
-//tenProgram.ReverseNumber();
+//tenProgram.ReverseNumber();  
 tenProgram.VowelCount();
